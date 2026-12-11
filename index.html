@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+    <title>APOEX AI | Inteligência Artificial</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">APOEX <span>AI</span></a>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#criador">Criar sites</a>
+        <a href="#mapa">Localizar lojas</a>
+    </nav>
+
+    <a href="#criador" class="header-button">Começar</a>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div class="tag">✦ INTELIGÊNCIA ARTIFICIAL</div>
+
+    <h1>
+        Crie sites com IA.<br>
+        <span>Encontre negócios pelo Brasil.</span>
+    </h1>
+
+    <p>
+        Desenvolva sites profissionais com HTML, CSS e JavaScript.
+        Encontre empresas e estabelecimentos em todo o Brasil.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#criador" class="button primary">Criar meu site →</a>
+        <a href="#mapa" class="button secondary">Encontrar empresas</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <span>⌘</span>
+        <h3>Programação com IA</h3>
+        <p>Geração de HTML, CSS e JS.</p>
+    </div>
+
+    <div class="feature">
+        <span>⌖</span>
+        <h3>Localizador nacional</h3>
+        <p>Encontre empresas e lojas.</p>
+    </div>
+
+    <div class="feature">
+        <span>◎</span>
+        <h3>Mapa interativo</h3>
+        <p>Visualize estabelecimentos.</p>
+    </div>
+</section>
+
+<section class="section" id="criador">
+    <div class="section-title">
+        <span>01 — DESENVOLVIMENTO</span>
+        <h2>Crie seu site com APOEX AI</h2>
+        <p>Descreva o projeto que você deseja desenvolver.</p>
+    </div>
+
+    <div class="workspace">
+        <div class="card prompt-card">
+            <label for="prompt">O que você deseja criar?</label>
+
+            <textarea id="prompt"
+                placeholder="Exemplo: Crie um site profissional para uma barbearia, com preços, serviços, fotos e botão de WhatsApp..."></textarea>
+
+            <label for="tipo">Tipo de projeto</label>
+
+            <select id="tipo">
+                <option>Site institucional</option>
+                <option>Loja virtual</option>
+                <option>Landing page</option>
+                <option>Portfólio</option>
+                <option>Cardápio digital</option>
+                <option>Sistema de agendamento</option>
+            </select>
+
+            <button class="button primary full" id="gerar">
+                ✦ Gerar código
+            </button>
+
+            <p id="status">Aguardando sua descrição...</p>
+        </div>
+
+        <div class="card editor">
+            <div class="editor-header">
+                <strong>EDITOR DE CÓDIGO</strong>
+                <span>APOEX EDITOR</span>
+            </div>
+
+            <div class="tabs">
+                <button class="tab active" data-code="html">HTML</button>
+                <button class="tab" data-code="css">CSS</button>
+                <button class="tab" data-code="js">JS</button>
+            </div>
+
+            <pre><code id="codigo">// Seu código aparecerá aqui.</code></pre>
+
+            <div class="editor-buttons">
+                <button class="button secondary" id="copiar">Copiar</button>
+                <button class="button primary" id="baixar">Baixar arquivo</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="mapa">
+    <div class="section-title">
+        <span>02 — GOOGLE MAPS</span>
+        <h2>Localizador de empresas</h2>
+        <p>Pesquise estabelecimentos em qualquer cidade do Brasil.</p>
+    </div>
+
+    <div class="card search-card">
+        <div class="search-fields">
+            <div>
+                <label for="categoria">O que você procura?</label>
+                <input id="categoria" placeholder="Ex.: Barbearia, restaurante, loja...">
+            </div>
+
+            <div>
+                <label for="cidade">Cidade e estado</label>
+                <input id="cidade" placeholder="Ex.: São Gonçalo, RJ">
+            </div>
+
+            <button class="button primary" id="pesquisar">Pesquisar</button>
+        </div>
+
+        <p id="mapStatus">Configure o Google Maps para começar a pesquisar.</p>
+    </div>
+
+    <div class="map-layout">
+        <div class="card map-card">
+            <div id="map">
+                <div class="map-message">
+                    <span>⌖</span>
+                    <h3>Mapa APOEX</h3>
+                    <p>Os estabelecimentos aparecerão aqui.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card businesses">
+            <h3>Empresas encontradas</h3>
+            <div id="resultados">
+                <p class="empty">Nenhuma pesquisa realizada.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="create-card">
+        <div>
+            <span>03 — CRIAÇÃO INTELIGENTE</span>
+            <h2>Encontre uma loja.<br><span>Crie um site para ela.</span></h2>
+            <p>Selecione uma empresa encontrada e prepare um projeto com suas informações.</p>
+        </div>
+
+        <button class="button primary" id="criarLoja" disabled>
+            Criar site para loja →
+        </button>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <a href="#" class="logo">APOEX <span>AI</span></a>
+    <p>Crie. Encontre. Conecte.</p>
+    <p>© 2026 APOEX AI</p>
+</footer>
+
+</body>
+</html>
